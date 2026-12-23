@@ -19,3 +19,6 @@ The script uses ordinary integer arithmetic and needs no downloaded data. Two pr
 Lean 4.33.1 checked the reduction from the stable matching definition to the two finite counting claims. The four executable checks establish those counts outside Lean. The upstream reduction passed its automated check. The full proof has not been peer reviewed. [Lean reduction](lean/oeis-a351413.R1.H2.R2.lean) · [Left to Solve submission](https://github.com/lefttosolve2/open-math-agents/pull/138337) · [Upstream check](https://github.com/lefttosolve2/open-math-agents/actions/runs/46357481898/job/141644851620)
 
 The project principal directed the research. OpenAI Codex derived the upper-bound argument, implemented the finite checks and wrote the Lean reduction. The group-table maxima, including the dihedral example with 268 stable assignments, were already reported by @ilpoli. [Earlier group computation](https://github.com/lefttosolve2/open-math-agents/pull/121288)
+
+---
+Research directed by Jamar Johnson, independent researcher. ORCID: https://orcid.org/0009-0006-2122-6991 · Research website: https://alchemist2014.github.io/ · Google Scholar: https://scholar.google.com/citations?user=DAL8p6wAAAAJ
